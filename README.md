@@ -12,7 +12,8 @@ Alongside software, I lead creative production across **4+ global content channe
 <a href="https://www.linkedin.com/feed/update/urn:li:activity:7402377259329667073/"><img src="https://raw.githubusercontent.com/guraygur0/guraygur0/86914a69bc4bb1f7aae7d63a914c0e6949bd1a5c/assets/card-production.svg" width="49%" alt="02 · Multi-channel production: workflows across 4+ global channels." /></a></p>
 
 **01 · AI-assisted task assignment.** A custom team panel that turns AI analysis into assigned tasks. [Read the story ↗︎](https://www.linkedin.com/feed/update/urn:li:activity:7427437145943900160/)<br>
-**02 · Multi-channel production.** Creative direction, editing and team coordination across 4+ global channels. [See the results ↗︎](https://www.linkedin.com/feed/update/urn:li:activity:7402377259329667073/)
+**02 · Multi-channel production.** Creative direction, editing and team coordination across 4+ global channels. [See the results ↗︎](https://www.linkedin.com/feed/update/urn:li:activity:7402377259329667073/)<br>
+**03 · Tools from my YouTube videos.** Every tool I show on [Guray](https://www.youtube.com/@Guray34), grouped by video (Turkish). [See the list ↗︎](https://github.com/guraygur0/guray-araclar)
 
 ### Tools I build with
 
